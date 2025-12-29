@@ -1,0 +1,15 @@
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# Windows
+Thumbs.db
